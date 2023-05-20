@@ -36,3 +36,8 @@ Pro vygenerování testů se musí rozbalit "Maven" menu po pravé straně ide. 
 
 1. "clean" - smaže všechny původní testy -> tím uvolní místo pro nové
 2. "test" - vygeneruje a spustí všechny dostupné testy (jednotkové i kontraktové)
+
+### Registrační kontrakt
+
+* uživatel má jedinečné jméno, správný email a heslo -> bude zaregistrován (zpráva: "User successfully created", status: 201)
+* uživatelské jméno už je používáno někým jiným -> uživateli je řečeno, že nemůže zaregistrovat (zpráva: "User exists", status: 400)
