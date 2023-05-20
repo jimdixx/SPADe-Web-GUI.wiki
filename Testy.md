@@ -41,3 +41,27 @@ Pro vygenerování testů se musí rozbalit "Maven" menu po pravé straně ide. 
 
 * uživatel má jedinečné jméno, správný email a heslo -> bude zaregistrován (zpráva: "User successfully created", status: 201)
 * uživatelské jméno už je používáno někým jiným -> uživateli je řečeno, že nemůže zaregistrovat (zpráva: "User exists", status: 400)
+
+### Přihlašovací kontrakt
+
+* uživatel je registrovaný a má správné heslo -> bude přihlášen (zpráva: "User logged in successfully", status: 200, token: "token")
+* uživatel není registrovaný -> není přihlášen a dostane obecnou zprávu (zpráva: "User login failed", status: 401)
+* uživatel je registrovaný, ale zadal chybné heslo -> není přihlášen a dostane obecnou zprávu (zpráva: "User login failed", status: 401)
+
+### Odhlašovací kontrakt
+
+* přihlášený uživatel se chce odhlásit -> uživatel je odhlášen (zpráva: "User logged out", status: 200)
+
+### About kontrakt
+
+* GET metoda -> vrátí informace o aplikaci (pole dat o verzích, status: 200)
+
+### Konfigurační kontrakt
+
+* uživatel po přihlášení uvidí všechny své konfigurace -> dostane seznam konfigurací, které se mu zobrazí(zpráva: ok, "configuration_ids": pole ID konfigurací, "configuration_names": pole názvů kofigurací, status: 200)
+* uživatel chce vidět hodnoty aktuální konfigurace -> dostane celou konfiguraci (zpráva: "configuration retrived", "configurations": konfugurace, status: 200)
+
+### Detection kontrakt
+
+* uživatel vejde na stránku "Detection" -> GET metoda, potřebuje seznam projektů a anti vzorů ("antiPatterns": [pole anti vzorů], "projects": [pole projektů], status: 200)
+* uživatel vybere projekty, nad kterými chce provádět detekcti vybraných anti vzorů -> po stisknutí tlačítka "Detect" se vrátí tabulka s detekcemi ([pole projektů s výsledky všech anti vzorů na projektu], status: 200)
