@@ -6,7 +6,9 @@ _Aktuální k 20.5.2023_
 
 * IntelliJ IDEA
 * XAMPP (pro MySQL)
-* MS SQL Server
+* MS SQL Server (Developer)
+* SQL Server Management Studio
+* SQL Server Configuration Manager
 
 ## Postup
 
@@ -32,9 +34,69 @@ _Aktuální k 20.5.2023_
 
 ## Spuštění a konfigurace MySQL databáze
 
-TODO
+**1. Nainstalovat XAMPP (pokud již nemáte)**
+
+* [Stažení](https://www.apachefriends.org/)
+* Při instalaci zaškrtnout MySQL, případně i phpMyAdmin
+
+**2. Spustit XAMPP**
+
+* Zapnout Apache a MySQL
+* MySQL databáze běží na portu 3306
+
+**3. Provést obnovu a konfiguraci databáze**
+
+* Pomocí rozhraní phpMyAdmin (localhost/phpmyadmin/) nebo MySQL Workbench (připojit k localhost:3306)
+* Vytvořit databázi s názvem _**spade**_ a charsetem _utf8mb4_general_ci_
+* Postupně importovat soubory
+   * db/spade/spade.sql
+   * db/spade/spade-views.sql
+   * db/spade/spade-config.sql
+   * (spade-data.sql - neveřejné)
+
 
 ## Spuštění a konfigurace MS SQL databáze
 
-TODO
+**1. Spustit služby**
+
+* SQL SERVER (MSSQLSERVER)
+* SQL SERVER VSS WRITER
+
+**2. Spustit SQL Server Management Studio**
+
+* Přihlásit se (vše nechat defaultně)
+
+**3. Povolit SQL Authentication**
+
+* V Object Explorer kliknout na server pravým -> Properties -> Security tab -> Server Authentication nastavit na SQL Server and Windows Authentication mode
+
+**4. Vytvořit databázi**
+
+* V Object Explorer rozkliknout server -> Databases pravým -> New Database
+* Název databáze: "_**authspade**_"
+
+**5. Vytvořit uživatele**
+
+* V Object Explorer rozklinout server -> Security -> Logins pravým -> New Login
+* Nastavit Login name na "test"
+* Vybrat SQL Server Authentication a nastavit libovolné password
+* Odkliknout Enforce pwd policy, Enforce pwd expiration i User must...
+* Default database: authspade
+
+**6. Vytvořit tabulky**
+
+* V databázi spustit skripty
+   * db/spawn/db.app_metadata_createTable.sql
+   * db/spawn/db.spawn_createUsersTable.sql
+   * db/spawn/spade-configurations.sql
+
+**7. Nakonfigurovat server**
+
+* Spustit SQL Server Configuration Manager
+* SQL Server Network Configuration -> Protocols ...
+* TCP/IP nastavit na Enabled
+* Rozkliknout TCP/IP -> IP Addresses -> Dole u IPAll nastavit port na 1433
+
+
+
 
