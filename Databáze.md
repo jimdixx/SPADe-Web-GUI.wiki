@@ -1,1 +1,1 @@
-TODO
+Know how k databázím v projektu
