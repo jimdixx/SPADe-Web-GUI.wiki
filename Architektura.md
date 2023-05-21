@@ -1,3 +1,16 @@
+# Rozdělení aplikace ve v2
+
+* V rámci v1 (verze 1) SPADe je aplikace de facto monolitem. Tedy není zde oddělen backend of frontendu "tlustou" čarou.
+* Překlápění aplikace do v2 (verze 2) oddělí frontend od backendu (alespoň dvě nezávislé aplikace). Spring aplikace bude pouze množina RESTful API (controllery, services), která bude posílat data ve formátu JSON klientské aplikaci (React JS), která je následně vykreslí.
+
+```
+------------     response: 200, {users:[uzivatele]} ------------
+|            | <---------------------------------   |            |                                 
+| REACT JS   | --------------------------------- >  | SPRING     |
+|            |   requst: localhost/v2/users         |            |
+  ------------                                        ------------
+```
+
 # HTTP návratové hodnoty
 
 ### v2/user/register
