@@ -9,7 +9,9 @@
 * Existují dvě anotace, které je možné použít při vytváření RESTful aplikace. @Controller a @RestController. Anotace @Controller je více generická a označuje obecný controller - ne nutně REST controller!
 * Druhá anotace pohodlně slučuje dohromady anotaci @Controller a @ResponseBody. Aplikace je čitelnější - programátor ví, že následující třída je právě REST controller a **ví, jaké chování může očekávat**.
 
-## Příklad REST controlleru (TODO REPLACE template controlleru, až bude nějaký ustálený)
+## Příklad REST controlleru 
+
+* (TODO REPLACE template controlleru, až bude nějaký ustálený)
 
 ```
 // anotace RestController - říká, že třída DummyController je REST controllerem
