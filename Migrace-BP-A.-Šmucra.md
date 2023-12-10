@@ -14,3 +14,6 @@ Jedná se o migraci kódu z BP A. Šmucra do nové architektury SPADe a SPAWn.
 1. Enums	
 1. Release
 
+## Postup migrace
+![](https://github.com/jimdixx/SPADe-Web-GUI/blob/dev/wiki_img/migrace_bp.svg)
+
