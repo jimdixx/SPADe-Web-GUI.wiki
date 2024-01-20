@@ -4,7 +4,10 @@
 * Překlápění aplikace do v2 (verze 2) rozdělilo frontend od backendu na dvě nezávislé aplikace. Spring aplikace je tedy množina RESTful API (controllery, services), která posílá data ve formátu JSON klientské aplikaci (React JS), která je následně vykreslí.
 * Kromě toho byla ve v2 přidána třetí aplikace Authenticator (Spring), která zajišťuje autentikaci.
 * Nová mikroservisní arichtektura ve verzi v2 vypadá takto:
+
 ![](https://github.com/jimdixx/SPADe-Web-GUI/blob/dev/wiki_img/arch-diagram.svg)
+
+* Odkazy na repozitáře nově vytvořených aplikacích se nachází [zde](https://github.com/jimdixx/SPADe-Web-GUI/wiki#souvisej%C3%ADc%C3%AD-repozit%C3%A1%C5%99e)
 
 # HTTP návratové hodnoty
 
