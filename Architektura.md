@@ -11,7 +11,7 @@
 
 # Spring Boot
 
-* Aplikace využívá klasické programátorské konvence technologie Spring Boot.
+* Aplikace využívá klasické programátorské konvence technologie Spring Boot a REST API.
 
 ## Spring REST Controller
 
