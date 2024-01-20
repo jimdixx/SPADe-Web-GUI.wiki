@@ -1,15 +1,10 @@
 # Rozdělení aplikace ve v2
 
-* V rámci v1 (verze 1) SPADe je aplikace de facto monolitem. Tedy není zde oddělen backend of frontendu "tlustou" čarou.
-* Překlápění aplikace do v2 (verze 2) oddělí frontend od backendu (alespoň dvě nezávislé aplikace). Spring aplikace bude pouze množina RESTful API (controllery, services), která bude posílat data ve formátu JSON klientské aplikaci (React JS), která je následně vykreslí.
-
-```
-------------     response: 200, {users:[uzivatele]} ------------
-|            | <---------------------------------   |            |                                 
-| REACT JS   | --------------------------------- >  | SPRING     |
-|            |   requst: localhost/v2/users         |            |
-  ------------                                        ------------
-```
+* V rámci v1 (verze 1) SPADe je aplikace de facto monolitem. Tedy není zde oddělen backend od frontendu "tlustou" čarou.
+* Překlápění aplikace do v2 (verze 2) rozdělilo frontend od backendu na dvě nezávislé aplikace. Spring aplikace je tedy množina RESTful API (controllery, services), která posílá data ve formátu JSON klientské aplikaci (React JS), která je následně vykreslí.
+* Kromě toho byla ve v2 přidána třetí aplikace Authenticator (Spring), která zajišťuje autentikaci.
+* Nová mikroservisní arichtektura ve verzi v2 vypadá takto:
+![](https://github.com/jimdixx/SPADe-Web-GUI/blob/dev/wiki_img/arch-diagram.svg)
 
 # HTTP návratové hodnoty
 
