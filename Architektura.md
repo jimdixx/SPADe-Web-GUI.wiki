@@ -11,6 +11,8 @@
 
 # Spring Boot
 
+* Aplikace využívá klasické programátorské konvence technologie Spring Boot.
+
 ## Spring REST Controller
 
 * Controller řídí logiku toku informací aplikace s MVC architekturou, tedy řídí, jak uživatel s aplikací komunikuje. Rozhoduje, jaký response odeslat na konkrétní uživatelský request.
