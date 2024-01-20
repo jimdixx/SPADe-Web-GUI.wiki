@@ -9,6 +9,16 @@
 
 * Odkazy na repozitáře nově vytvořených aplikacích se nachází [zde](https://github.com/jimdixx/SPADe-Web-GUI/wiki#souvisej%C3%ADc%C3%AD-repozit%C3%A1%C5%99e)
 
+# Spring Boot
+
+## Spring REST Controller
+
+* Controller řídí logiku toku informací aplikace s MVC architekturou, tedy řídí, jak uživatel s aplikací komunikuje. Rozhoduje, jaký response odeslat na konkrétní uživatelský request.
+* Spring aplikace v kontextu SPADe v2 je pouze RESTové API, všechny controllery jsou tedy anotovány pomocí @RestController. Tato anotace implikuje, že třída je REST controller (správná konvence).
+
+## Spring Boot dokumentace
+* https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/
+
 # HTTP návratové hodnoty
 
 ### v2/user/register
