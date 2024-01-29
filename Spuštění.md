@@ -8,6 +8,7 @@ _Aktuální k 20.5.2023_
 * MS SQL Server (Developer)
 * SQL Server Management Studio
 * SQL Server Configuration Manager
+* Maven
 
 **1. Spustit a nakonfigurovat MySQL databázi**
 
