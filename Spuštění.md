@@ -27,8 +27,8 @@ _Aktuální k 20.5.2023_
 
 **4. Spustit aplikaci**
 
-* V každém kořenovém adresáři všech aplikací je build.bat skript, který vytvoří distribuční verze aplikace. Poté tyto aplikace jsou automaticky spuštěny.
-* po úspěšném nastartování všech tří služeb (SPADe, Auth a SPAWn) je aplikace dostupná na portu 3000 na localhostu.
+* V každém kořenovém adresáři všech služeb je build.bat skript, který vytvoří distribuční verze služby. Poté tyto služby jsou automaticky spuštěny.
+* Po úspěšném nastartování všech tří služeb (SPADe, Auth a SPAWn) je aplikace dostupná na portu 3000 na localhostu.
 
 ## Postup spuštění v IDE
 
