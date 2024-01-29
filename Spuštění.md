@@ -25,9 +25,10 @@ _Aktuální k 20.5.2023_
    * Nastavit _account.user.name_ a _account.user.password_ (pro původní verzi SPADe)
    * Přidat řádku: _DATA_PATH=data/_
 
-**4. Spustit JARka**
+**4. Spustit aplikaci**
 
-* 
+* V každém kořenovém adresáři všech aplikací je build.bat skript, který vytvoří distribuční verze aplikace. Poté tyto aplikace jsou automaticky spuštěny.
+* po úspěšném nastartování všech tří služeb (SPADe, Auth a SPAWn) je aplikace dostupná na portu 3000 na localhostu.
 
 ## Postup spuštění v IDE
 
